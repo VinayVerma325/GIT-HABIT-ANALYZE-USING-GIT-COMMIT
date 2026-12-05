@@ -1,0 +1,22 @@
+{
+  "name": "gitkairos-backend",
+  "version": "3.0.0",
+  "description": "GitKairos REST API: 3-layer explainable analysis of Git commit metadata",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
